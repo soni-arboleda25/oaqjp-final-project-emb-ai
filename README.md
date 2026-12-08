@@ -1,6 +1,6 @@
-# Final Project - Proyecto final
+# Final Project
 
-## Emotion Detection - Detector de Emociones
+## Emotion Detection 
 
 This project develops an AI-powered emotion detection
 web application using IBM Watson NLP, Python and Flask.
